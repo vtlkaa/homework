@@ -43,12 +43,6 @@ Get-Content -Raw .\examples\network.txt | python .\src\main.py
 Get-Content -Raw .\examples\warehouse.txt | python .\src\main.py
 ```
 
-Для проверки ошибочных входных данных:
-
-```powershell
-Get-Content -Raw .\examples\cases.txt | python .\src\main.py
-```
-
 ## Синтаксис языка
 
 **Числа:** восьмеричные числа, начинающиеся с `0o` или `0O`.
