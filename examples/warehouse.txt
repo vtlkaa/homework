@@ -1,0 +1,5 @@
+capacity = 0o1000;
+aisles = 0o12;
+shelfcounts = [0o10, 0o14, 0o20];
+storage = [.{capacity}., .{aisles}., [0o1, .{shelfcounts}.]];
+timeout = .{unknown}.;

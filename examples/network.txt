@@ -1,0 +1,5 @@
+port = 0o17620;
+maxconnections = 0o144;
+timeouts = [0o36, 0o74, 0o132];
+settings = [.{port}., .{maxconnections}., .{timeouts}.];
+
